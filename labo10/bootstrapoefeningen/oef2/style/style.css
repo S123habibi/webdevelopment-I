@@ -1,0 +1,20 @@
+
+body {
+    margin: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.blok {
+    height: 122px;
+    background-color: #d9dce2;
+    margin-bottom: 15px;
+}
+
+
+.blok:nth-child(even) {
+    background-color: #adb5bd;
+}
